@@ -116,7 +116,7 @@ export default function Footer() {
           }}
         >
           With love,<br />
-          <span style={{ color: 'var(--color-blush)', fontSize: '14px' }}>The Zreiqat Family</span>
+          <span style={{ color: 'var(--color-blush)', fontSize: '14px' }}>The Zraiqat Family</span>
         </motion.p>
 
         {/* Bottom copyright */}

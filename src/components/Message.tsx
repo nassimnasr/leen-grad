@@ -59,8 +59,7 @@ export default function Message() {
             lineHeight: 1.8,
             marginBottom: '24px'
           }}>
-            Behind every successful woman is a journey of perseverance,
-            dedication, and the courage to pursue her dreams.
+            The God of heaven Himself will prosper us; therefore we His servants will arise and build.
           </blockquote>
 
           <cite style={{
@@ -72,7 +71,7 @@ export default function Message() {
             letterSpacing: '0.15em',
             textTransform: 'uppercase'
           }}>
-            — A celebration of Leen's achievement
+            — Nehemiah 2:20
           </cite>
         </motion.div>
 

@@ -133,7 +133,7 @@ export async function POST(request: Request) {
             </div>
 
             <p style="color: #6E87A6; font-size: 12px;">
-              Sent from Dr. Leen Zreiqat's Graduation RSVP Site
+              Sent from Dr. Leen Zraiqat's Graduation RSVP Site
             </p>
           </div>
         </body>

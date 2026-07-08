@@ -2,6 +2,8 @@
 
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
+import Image from 'next/image';
+import qrCode from './qr.png';
 
 const VENUE_URL = "https://maps.app.goo.gl/gXJrWLAyFKeTvWeZA?g_st=it";
 
@@ -162,127 +164,55 @@ export default function EventDetails() {
             target="_blank"
             rel="noopener noreferrer"
             style={{
-              display: 'block',
-              position: 'relative',
-              borderRadius: '8px',
-              overflow: 'hidden',
-              textDecoration: 'none'
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              gap: '24px',
+              textDecoration: 'none',
+              padding: '40px 24px',
+              background: 'rgba(28, 47, 87, 0.3)',
+              border: '1px solid rgba(231, 183, 198, 0.15)',
+              borderRadius: '12px',
+              maxWidth: '400px',
+              margin: '0 auto',
+              cursor: 'pointer',
+              transition: 'all 0.3s ease'
             }}
           >
-            {/* Styled map container */}
+            {/* QR Code Image */}
             <div style={{
               position: 'relative',
-              paddingTop: '56.25%', // 16:9 aspect ratio
-              background: 'linear-gradient(135deg, var(--color-navy) 0%, var(--color-navy-deep) 100%)',
+              width: '220px',
+              height: '220px',
+              borderRadius: '12px',
+              overflow: 'hidden',
               border: '2px solid var(--color-blush)',
-              borderRadius: '8px',
-              boxShadow: 'var(--shadow-elevated)'
+              boxShadow: '0 8px 32px rgba(231, 183, 198, 0.15)',
+              transition: 'transform 0.3s ease, box-shadow 0.3s ease'
             }}>
-              {/* Map placeholder with decorative elements */}
-              <div style={{
-                position: 'absolute',
-                inset: 0,
-                display: 'flex',
-                flexDirection: 'column',
-                alignItems: 'center',
-                justifyContent: 'center',
-                gap: '16px'
-              }}>
-                {/* Location icon */}
-                <div style={{
-                  width: '64px',
-                  height: '64px',
-                  border: '2px solid var(--color-blush)',
-                  borderRadius: '50%',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  background: 'rgba(231, 183, 198, 0.1)'
-                }}>
-                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--color-blush)" strokeWidth="1.5">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                    <circle cx="12" cy="10" r="3" />
-                  </svg>
-                </div>
-
-                <p style={{
-                  fontFamily: 'var(--font-sans)',
-                  fontSize: '14px',
-                  letterSpacing: '0.1em',
-                  color: 'var(--color-dusty-blue)',
-                  textTransform: 'uppercase'
-                }}>
-                  Tap to view on Google Maps
-                </p>
-              </div>
-
-              {/* Gold corner accents */}
-              <div style={{
-                position: 'absolute',
-                top: '12px',
-                left: '12px',
-                width: '24px',
-                height: '24px',
-                borderTop: '2px solid var(--color-gold)',
-                borderLeft: '2px solid var(--color-gold)'
-              }} />
-              <div style={{
-                position: 'absolute',
-                top: '12px',
-                right: '12px',
-                width: '24px',
-                height: '24px',
-                borderTop: '2px solid var(--color-gold)',
-                borderRight: '2px solid var(--color-gold)'
-              }} />
-              <div style={{
-                position: 'absolute',
-                bottom: '12px',
-                left: '12px',
-                width: '24px',
-                height: '24px',
-                borderBottom: '2px solid var(--color-gold)',
-                borderLeft: '2px solid var(--color-gold)'
-              }} />
-              <div style={{
-                position: 'absolute',
-                bottom: '12px',
-                right: '12px',
-                width: '24px',
-                height: '24px',
-                borderBottom: '2px solid var(--color-gold)',
-                borderRight: '2px solid var(--color-gold)'
-              }} />
+              <Image
+                src={qrCode}
+                alt="QR Code - Scan to view venue location on Google Maps"
+                fill
+                style={{ objectFit: 'cover' }}
+              />
             </div>
 
-            {/* Get Directions Button overlay */}
-            <div style={{
-              position: 'absolute',
-              bottom: '24px',
-              right: '24px',
-              padding: '12px 24px',
-              background: 'var(--color-navy-deep)',
-              border: '1px solid var(--color-blush)',
-              borderRadius: '4px',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '8px',
-              transition: 'all 0.3s ease'
+            {/* Text */}
+            <p style={{
+              fontFamily: 'var(--font-sans)',
+              fontSize: '14px',
+              letterSpacing: '0.08em',
+              color: 'var(--color-dusty-blue)',
+              textTransform: 'uppercase',
+              textAlign: 'center',
+              lineHeight: 1.6
             }}>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-blush)" strokeWidth="2">
-                <polygon points="3 11 22 2 13 21 11 13 3 11" />
-              </svg>
-              <span style={{
-                fontFamily: 'var(--font-sans)',
-                fontSize: '12px',
-                fontWeight: 500,
-                letterSpacing: '0.1em',
-                textTransform: 'uppercase',
-                color: 'var(--color-blush-light)'
-              }}>
-                Get Directions
+              Scan or click the QR code<br />
+              <span style={{ color: 'var(--color-blush)', fontWeight: 500 }}>
+                to find the venue location
               </span>
-            </div>
+            </p>
           </a>
         </motion.div>
       </div>

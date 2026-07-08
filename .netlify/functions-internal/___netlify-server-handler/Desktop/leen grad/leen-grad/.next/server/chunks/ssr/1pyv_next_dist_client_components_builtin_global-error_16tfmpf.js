@@ -1,0 +1,3 @@
+module.exports=[45715,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(48684);a.n(d("[project]/Desktop/leen grad/leen-grad/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},71117,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(48684);a.n(d("[project]/Desktop/leen grad/leen-grad/node_modules/next/dist/client/components/builtin/global-error.js"))},47205,a=>{"use strict";a.i(45715);var b=a.i(71117);a.n(b)},66694,a=>{a.n(a.i(47205))}];
+
+//# sourceMappingURL=1pyv_next_dist_client_components_builtin_global-error_16tfmpf.js.map

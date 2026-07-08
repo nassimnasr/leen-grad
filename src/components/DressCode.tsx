@@ -10,6 +10,8 @@ const COLORS = [
   { name: 'Blush Pink', hex: '#E7B7C6' },
   { name: 'Off White', hex: '#FFF4F7' },
   { name: 'Gold Accent', hex: '#D4AF37' },
+  { name: 'Purple', hex: '#7B4B94' },
+  { name: 'Light Green', hex: '#90EE90' },
 ];
 
 function ColorSwatch({ color, index }: { color: typeof COLORS[0]; index: number }) {

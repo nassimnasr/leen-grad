@@ -184,7 +184,7 @@ export default function Hero() {
               lineHeight: 1.1
             }}
           >
-            Dr. Leen <span className="foil-text">Zreiqat</span>
+            Dr. Leen <span className="foil-text">Zraiqat</span>
           </motion.h1>
 
           <motion.div
