@@ -136,7 +136,7 @@ export default function EventDetails() {
               lineHeight: 1.8
             }}>
               The celebration will be held<br />
-              at a premier location in Amman
+              at a premier location in Fuheis
             </p>
           </motion.div>
         </div>

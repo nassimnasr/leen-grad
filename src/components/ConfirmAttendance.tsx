@@ -109,21 +109,8 @@ export default function ConfirmAttendance() {
           </a>
         </motion.div>
 
-        <motion.p
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          style={{
-            fontFamily: 'var(--font-serif)',
-            fontSize: '14px',
-            fontStyle: 'italic',
-            color: 'var(--color-blush)',
-            marginTop: '32px'
-          }}
-        >
-          We look forward to celebrating with you!
-        </motion.p>
+
+
       </div>
     </section>
   );
