@@ -3,12 +3,12 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Dr. Leen Zraiqat | Graduation Celebration",
-  description: "You're invited to celebrate Dr. Leen Zraiqat's graduation as Doctor of Dental Surgery. Join us on August 29, 2026 at 6:30 PM.",
+  description: "You're invited to celebrate Dr. Leen Zraiqat's graduation as Doctor of Dental Surgery. Join us on August 29, 2026 at 7:00 PM.",
   keywords: ["graduation", "celebration", "dental surgery", "Dr. Leen Zraiqat", "invitation"],
   authors: [{ name: "Leen Zraiqat" }],
   openGraph: {
     title: "Dr. Leen Zraiqat | Graduation Celebration",
-    description: "You're invited to celebrate Dr. Leen Zraiqat's graduation as Doctor of Dental Surgery. Join us on August 29, 2026 at 6:30 PM.",
+    description: "You're invited to celebrate Dr. Leen Zraiqat's graduation as Doctor of Dental Surgery. Join us on August 29, 2026 at 7:00 PM.",
     type: "website",
     locale: "en_US",
   },

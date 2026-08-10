@@ -89,7 +89,7 @@ export default function EventDetails() {
               lineHeight: 1.8
             }}>
               Saturday, August 29, 2026<br />
-              <span style={{ color: 'var(--color-blush)', fontWeight: 500 }}>6:30 PM</span>
+              <span style={{ color: 'var(--color-blush)', fontWeight: 500 }}>7:00 PM</span>
             </p>
           </motion.div>
 

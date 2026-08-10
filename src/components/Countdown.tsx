@@ -11,7 +11,7 @@ interface TimeLeft {
   seconds: number;
 }
 
-const TARGET_DATE = new Date('2026-08-29T18:30:00').getTime();
+const TARGET_DATE = new Date('2026-08-29T19:00:00').getTime();
 
 function calculateTimeLeft(): TimeLeft {
   const now = new Date().getTime();
@@ -152,7 +152,7 @@ export default function Countdown() {
             color: 'var(--color-dusty-blue)',
             marginBottom: '48px'
           }}>
-            August 29, 2026 at 6:30 PM
+            August 29, 2026 at 7:00 PM
           </p>
         </motion.div>
 
